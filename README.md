@@ -120,6 +120,13 @@ python tests/visual_benchmark.py --build-dir build --threads 8 --ops 60000 --rea
 - `hit_rate.svg`
 - `benchmark_report.md`
 
+## 最近一次 Bug 迭代
+
+- 修复 `tests/integration_arc_test.cpp` 中 `assert(...)` 与模板类型 `ARCCache<int, int>` 组合时的宏参数解析问题。
+- 具体做法：对相关断言表达式使用双括号包裹，避免模板逗号被 `assert` 宏误判为多个参数。
+- 修复 `tests/visual_benchmark.py` 对科学计数法吞吐输出的解析问题，例如 `8.87e+06 ops/s`。
+- 优化 `hit_rate.svg` 的展示方式，改为局部坐标轴放大并提高标签精度，使小幅差异更易观察。
+
 ## 测试内容说明
 
 ### 单元测试（`tests/unit_components_test.cpp`）

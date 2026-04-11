@@ -77,7 +77,7 @@ void TestAdaptivePointerP() {
   cache.Put(3, 3);   // 2: T1 victim -> B1
 
   auto g2 = cache.Get(2);
-  assert(g2.state == ARCCache<int, int>::AccessState::kGhostHitB1);
+  assert((g2.state == ARCCache<int, int>::AccessState::kGhostHitB1));
 
   std::size_t before = cache.partition_p();
   cache.Put(2, 2);  // B1 hit -> p 增大，同时可能把 T2 victim 放到 B2
@@ -85,7 +85,7 @@ void TestAdaptivePointerP() {
   assert(increased > before);
 
   auto g1 = cache.Get(1);
-  assert(g1.state == ARCCache<int, int>::AccessState::kGhostHitB2);
+  assert((g1.state == ARCCache<int, int>::AccessState::kGhostHitB2));
 
   cache.Put(1, 1);  // B2 hit -> p 减小
   std::size_t decreased = cache.partition_p();

@@ -61,4 +61,11 @@ python tests/visual_benchmark.py --build-dir build --threads 8 --ops 60000 --rea
 - `hit_rate.svg`
 - `benchmark_report.md`
 
+## 最近一次 Bug 迭代
+
+- 修复 `integration_arc_test.cpp` 中 `assert(...)` 与模板类型组合时的宏参数解析问题。
+- 处理方式是为相关断言表达式增加双括号，避免模板参数中的逗号被宏拆分。
+- 修复 `visual_benchmark.py` 对科学计数法吞吐输出的解析失败问题。
+- 调整命中率图为局部放大坐标轴，并提升标签精度，便于观察细小差异。
+
 > Windows + MSVC 可执行文件名可能为 `test_unit_components.exe`、`test_integration_arc.exe`、`test_concurrency_stress.exe`。

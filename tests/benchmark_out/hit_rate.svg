@@ -5,32 +5,32 @@
 <line x1="70" y1="350" x2="870" y2="350" stroke="#94a3b8"/>
 <line x1="70" y1="55" x2="70" y2="350" stroke="#94a3b8"/>
 <line x1="70" y1="350.00" x2="870" y2="350.00" stroke="#e2e8f0"/>
-<text class="axis" x="62" y="354.00" text-anchor="end">0.1236</text>
+<text class="axis" x="62" y="354.00" text-anchor="end">0.1232</text>
 <line x1="70" y1="291.00" x2="870" y2="291.00" stroke="#e2e8f0"/>
-<text class="axis" x="62" y="295.00" text-anchor="end">0.1244</text>
+<text class="axis" x="62" y="295.00" text-anchor="end">0.1238</text>
 <line x1="70" y1="232.00" x2="870" y2="232.00" stroke="#e2e8f0"/>
-<text class="axis" x="62" y="236.00" text-anchor="end">0.1251</text>
+<text class="axis" x="62" y="236.00" text-anchor="end">0.1243</text>
 <line x1="70" y1="173.00" x2="870" y2="173.00" stroke="#e2e8f0"/>
-<text class="axis" x="62" y="177.00" text-anchor="end">0.1259</text>
+<text class="axis" x="62" y="177.00" text-anchor="end">0.1249</text>
 <line x1="70" y1="114.00" x2="870" y2="114.00" stroke="#e2e8f0"/>
-<text class="axis" x="62" y="118.00" text-anchor="end">0.1267</text>
+<text class="axis" x="62" y="118.00" text-anchor="end">0.1254</text>
 <line x1="70" y1="55.00" x2="870" y2="55.00" stroke="#e2e8f0"/>
-<text class="axis" x="62" y="59.00" text-anchor="end">0.1274</text>
-<rect class="bar" x="70.00" y="190.72" width="148.80" height="159.28" rx="4"/>
+<text class="axis" x="62" y="59.00" text-anchor="end">0.1260</text>
+<rect class="bar" x="70.00" y="117.79" width="148.80" height="232.21" rx="4"/>
 <text class="axis" x="144.40" y="368" text-anchor="middle">b1</text>
-<text class="value" x="144.40" y="184.72" text-anchor="middle">0.1257</text>
-<rect class="bar" x="232.80" y="94.04" width="148.80" height="255.96" rx="4"/>
+<text class="value" x="144.40" y="111.79" text-anchor="middle">0.1254</text>
+<rect class="bar" x="232.80" y="247.20" width="148.80" height="102.80" rx="4"/>
 <text class="axis" x="307.20" y="368" text-anchor="middle">b2</text>
-<text class="value" x="307.20" y="88.04" text-anchor="middle">0.1269</text>
-<rect class="bar" x="395.60" y="179.68" width="148.80" height="170.32" rx="4"/>
+<text class="value" x="307.20" y="241.20" text-anchor="middle">0.1242</text>
+<rect class="bar" x="395.60" y="159.61" width="148.80" height="190.39" rx="4"/>
 <text class="axis" x="470.00" y="368" text-anchor="middle">b4</text>
-<text class="value" x="470.00" y="173.68" text-anchor="middle">0.1258</text>
-<rect class="bar" x="558.40" y="310.96" width="148.80" height="39.04" rx="4"/>
+<text class="value" x="470.00" y="153.61" text-anchor="middle">0.1250</text>
+<rect class="bar" x="558.40" y="296.79" width="148.80" height="53.21" rx="4"/>
 <text class="axis" x="632.80" y="368" text-anchor="middle">b8</text>
-<text class="value" x="632.80" y="304.96" text-anchor="middle">0.1241</text>
-<rect class="bar" x="721.20" y="158.99" width="148.80" height="191.01" rx="4"/>
+<text class="value" x="632.80" y="290.79" text-anchor="middle">0.1237</text>
+<rect class="bar" x="721.20" y="108.21" width="148.80" height="241.79" rx="4"/>
 <text class="axis" x="795.60" y="368" text-anchor="middle">b16</text>
-<text class="value" x="795.60" y="152.99" text-anchor="middle">0.1261</text>
+<text class="value" x="795.60" y="102.21" text-anchor="middle">0.1255</text>
 <text class="axis" x="470.00" y="398" text-anchor="middle">batch size</text>
 <text class="axis" transform="translate(20,202.50) rotate(-90)" text-anchor="middle">hit-rate</text>
 </svg>

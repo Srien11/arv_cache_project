@@ -7,30 +7,30 @@
 <line x1="70" y1="350.00" x2="870" y2="350.00" stroke="#e2e8f0"/>
 <text class="axis" x="62" y="354.00" text-anchor="end">0.00</text>
 <line x1="70" y1="291.00" x2="870" y2="291.00" stroke="#e2e8f0"/>
-<text class="axis" x="62" y="295.00" text-anchor="end">892882.00</text>
+<text class="axis" x="62" y="295.00" text-anchor="end">826826.00</text>
 <line x1="70" y1="232.00" x2="870" y2="232.00" stroke="#e2e8f0"/>
-<text class="axis" x="62" y="236.00" text-anchor="end">1785764.00</text>
+<text class="axis" x="62" y="236.00" text-anchor="end">1653652.00</text>
 <line x1="70" y1="173.00" x2="870" y2="173.00" stroke="#e2e8f0"/>
-<text class="axis" x="62" y="177.00" text-anchor="end">2678646.00</text>
+<text class="axis" x="62" y="177.00" text-anchor="end">2480478.00</text>
 <line x1="70" y1="114.00" x2="870" y2="114.00" stroke="#e2e8f0"/>
-<text class="axis" x="62" y="118.00" text-anchor="end">3571528.00</text>
+<text class="axis" x="62" y="118.00" text-anchor="end">3307304.00</text>
 <line x1="70" y1="55.00" x2="870" y2="55.00" stroke="#e2e8f0"/>
-<text class="axis" x="62" y="59.00" text-anchor="end">4464410.00</text>
-<rect class="bar" x="70.00" y="96.09" width="148.80" height="253.91" rx="4"/>
+<text class="axis" x="62" y="59.00" text-anchor="end">4134130.00</text>
+<rect class="bar" x="70.00" y="73.43" width="148.80" height="276.57" rx="4"/>
 <text class="axis" x="144.40" y="368" text-anchor="middle">b1</text>
-<text class="value" x="144.40" y="90.09" text-anchor="middle">3842590.00</text>
-<rect class="bar" x="232.80" y="90.93" width="148.80" height="259.07" rx="4"/>
+<text class="value" x="144.40" y="67.43" text-anchor="middle">3875890.00</text>
+<rect class="bar" x="232.80" y="63.74" width="148.80" height="286.26" rx="4"/>
 <text class="axis" x="307.20" y="368" text-anchor="middle">b2</text>
-<text class="value" x="307.20" y="84.93" text-anchor="middle">3920680.00</text>
-<rect class="bar" x="395.60" y="83.68" width="148.80" height="266.32" rx="4"/>
+<text class="value" x="307.20" y="67.00" text-anchor="middle">4011690.00</text>
+<rect class="bar" x="395.60" y="69.15" width="148.80" height="280.85" rx="4"/>
 <text class="axis" x="470.00" y="368" text-anchor="middle">b4</text>
-<text class="value" x="470.00" y="77.68" text-anchor="middle">4030410.00</text>
+<text class="value" x="470.00" y="67.00" text-anchor="middle">3935870.00</text>
 <rect class="bar" x="558.40" y="55.00" width="148.80" height="295.00" rx="4"/>
 <text class="axis" x="632.80" y="368" text-anchor="middle">b8</text>
-<text class="value" x="632.80" y="67.00" text-anchor="middle">4464410.00</text>
-<rect class="bar" x="721.20" y="72.53" width="148.80" height="277.47" rx="4"/>
+<text class="value" x="632.80" y="67.00" text-anchor="middle">4134130.00</text>
+<rect class="bar" x="721.20" y="60.17" width="148.80" height="289.83" rx="4"/>
 <text class="axis" x="795.60" y="368" text-anchor="middle">b16</text>
-<text class="value" x="795.60" y="67.00" text-anchor="middle">4199120.00</text>
+<text class="value" x="795.60" y="67.00" text-anchor="middle">4061610.00</text>
 <text class="axis" x="470.00" y="398" text-anchor="middle">batch size</text>
 <text class="axis" transform="translate(20,202.50) rotate(-90)" text-anchor="middle">ops/s</text>
 </svg>
