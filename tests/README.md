@@ -33,4 +33,32 @@ cmake --build build
 ./build/test_concurrency_stress --threads=16 --ops=120000 --read-ratio=80 --batch-size=32
 ```
 
+## 可视化压测（CSV + SVG + Markdown）
+
+脚本：`tests/visual_benchmark.py`
+
+双击运行（无需终端）：
+
+- 项目根目录 `run_visual_quick.bat`
+
+一键预设（推荐先用）：
+
+```bash
+python tests/visual_benchmark.py --build-dir build --preset quick
+python tests/visual_benchmark.py --build-dir build --preset full
+```
+
+自定义模式：
+
+```bash
+python tests/visual_benchmark.py --build-dir build --threads 8 --ops 60000 --read-ratio 70 --batch-sizes 1,2,4,8,16,32,64
+```
+
+输出目录默认：`tests/benchmark_out/`
+
+- `benchmark_results.csv`
+- `throughput.svg`
+- `hit_rate.svg`
+- `benchmark_report.md`
+
 > Windows + MSVC 可执行文件名可能为 `test_unit_components.exe`、`test_integration_arc.exe`、`test_concurrency_stress.exe`。

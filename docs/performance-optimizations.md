@@ -80,3 +80,31 @@
 **收益**：
 
 - 可复现实验；便于在不同硬件/负载下对比性能。
+
+## 7) 可视化基准工具（CSV + SVG + 报告）
+
+**位置**：`tests/visual_benchmark.py`
+
+- 自动批量运行并发压测（遍历 `batch-size`）。
+- 自动产出：
+  - `benchmark_results.csv`
+  - `throughput.svg`
+  - `hit_rate.svg`
+  - `benchmark_report.md`
+
+**收益**：
+
+- 一次命令得到可对比的图表和结论。
+- 方便将性能结果纳入项目文档和版本记录。
+
+## 8) 一键预设（quick/full）
+
+**位置**：`tests/visual_benchmark.py`
+
+- 新增 `--preset quick`：快速出图，适合日常验证。
+- 新增 `--preset full`：更重负载，适合基准对比。
+
+**收益**：
+
+- 减少手动拼参数成本。
+- 提升基准测试可重复性与团队协作一致性。

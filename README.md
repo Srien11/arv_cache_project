@@ -23,7 +23,8 @@ arc-cache-project/
 ├─ tests/
 │  ├─ unit_components_test.cpp
 │  ├─ integration_arc_test.cpp
-│  └─ concurrency_stress_test.cpp
+│  ├─ concurrency_stress_test.cpp
+│  └─ visual_benchmark.py
 ├─ docs/
 │  ├─ architecture.md
 │  ├─ api.md
@@ -32,6 +33,7 @@ arc-cache-project/
 ├─ examples/
 │  └─ arc_demo.cpp
 ├─ CMakeLists.txt
+├─ run_visual_quick.bat
 └─ README.md
 ```
 
@@ -92,6 +94,32 @@ cmake --build build
 ./build/test_concurrency_stress --threads=16 --ops=120000 --read-ratio=80 --batch-size=32
 ```
 
+## 可视化测试（先做这个）
+
+一键双击运行（无需终端输入）：
+
+- `run_visual_quick.bat`
+
+一键预设：
+
+```bash
+python tests/visual_benchmark.py --build-dir build --preset quick
+python tests/visual_benchmark.py --build-dir build --preset full
+```
+
+自定义参数：
+
+```bash
+python tests/visual_benchmark.py --build-dir build --threads 8 --ops 60000 --read-ratio 70 --batch-sizes 1,2,4,8,16,32,64
+```
+
+默认输出目录：`tests/benchmark_out/`
+
+- `benchmark_results.csv`
+- `throughput.svg`
+- `hit_rate.svg`
+- `benchmark_report.md`
+
 ## 测试内容说明
 
 ### 单元测试（`tests/unit_components_test.cpp`）
@@ -120,12 +148,14 @@ cmake --build build
   - `size() <= capacity()`
   - `partition_p() <= capacity()`
 
-## 已实现优化（每次都会文档化）
+## 已实现优化（全部文档化）
 
 - 批量接口：`GetBatch/PutBatch`
 - 输出缓冲复用：`GetBatch(..., out_buffer)`
 - 压测参数化：线程数、读写比、key 空间、批量大小
 - 压测局部计数汇总：减少统计原子竞争
+- 可视化基准：CSV + SVG + Markdown 自动报告
+- 一键预设：`quick/full`
 
 详情见：`docs/performance-optimizations.md`。
 
